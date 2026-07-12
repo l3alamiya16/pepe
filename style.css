@@ -1,0 +1,64 @@
+body {
+   
+background-image: url(https://thumbs.dreamstime.com/b/football-field-stadium-background-empty-space-green-lines-open-center-ideal-as-sports-design-banners-promotional-376963051.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+    background-attachment: fixed;
+   height: 100%;
+   width: 100%;
+   
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(143, 207, 245, 0.349) ;
+    border: 1px;
+    border-color: blue;
+    border-radius: 15px;
+    margin: 30px;
+    padding: 30px;
+    
+}
+
+
+header {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFc4VjjSN5TX42B8NitN_Tu478mWRWmr2v-iz_22ncig&s=10);
+    background-repeat: repeat;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 30px;
+}
+
+#buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.button {
+    border: 1px;
+    border-radius: 15px;
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 50px;
+    color: black;
+}
+
+.button:hover {
+    background-color: greenyellow;
+    height: 70px;
+    width: 220px;
+    transition: 0.5s;
+    color: aqua;
+}
+
+.separator {
+    color: green;
+    height: 5px;
+    background-color: green;
+}
